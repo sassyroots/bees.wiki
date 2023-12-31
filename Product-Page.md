@@ -1,6 +1,7 @@
 All that is needed is the front matter
 ---
 
+```
 layout: layouts/[product type, eg lips]
 title: 
 badge: 
@@ -21,3 +22,4 @@ img:
     - image.png
   thumb: impage-thumb.png
   alt: 
+```
